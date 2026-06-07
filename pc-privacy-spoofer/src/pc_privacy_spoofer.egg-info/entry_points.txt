@@ -1,0 +1,3 @@
+[console_scripts]
+privacy-spoofer = privacy_spoofer.cli:main
+privacy-spoofer-gui = privacy_spoofer.gui:main
